@@ -1,0 +1,42 @@
+# ---------- 依赖 ----------
+node_modules/
+
+# ---------- 构建产物（可随时重新生成）----------
+dist/
+dist-single/
+coverage/
+
+# ---------- 本地日志与缓存 ----------
+*.log
+.vite-dev.err.log
+.eslintcache
+*.tsbuildinfo
+
+# ---------- 编辑器 / 操作系统 ----------
+.trae/
+.screenshots/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 环境变量与密钥：严禁上传 ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa
+id_ed25519
+*.kubeconfig
+
+# ---------- 打包与大文件 ----------
+*.tar
+*.tgz
+*.zip
+*.7z
